@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: atelier-vela-cursor
+    runtime: static
+    rootDir: cursor
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+
+  - type: web
+    name: atelier-antigravity
+    runtime: static
+    rootDir: antigravity
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
