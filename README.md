@@ -6,8 +6,8 @@ A side-by-side comparison of building the **Atelier** interactive 3D lighting sh
 
 | Version | Studio Name | Live URL | Source Folder |
 | --- | --- | --- | --- |
-| **Cursor** | Atelier Vela | _Deploying via Render Blueprint…_ | [`cursor/`](./cursor/) |
-| **Google Antigravity** | Atelier | _Deploying via Render Blueprint…_ | [`antigravity/`](./antigravity/) |
+| **Cursor** | Atelier Vela | [atelier-vela-cursor.onrender.com](https://atelier-vela-cursor.onrender.com) | [`cursor/`](./cursor/) |
+| **Google Antigravity** | Atelier | [atelier-antigravity.onrender.com](https://atelier-antigravity.onrender.com) | [`antigravity/`](./antigravity/) |
 
 ---
 
